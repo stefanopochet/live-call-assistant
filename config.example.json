@@ -1,0 +1,18 @@
+{
+  "me_name": "Alex",
+  "them_name": "Others",
+  "python": "/ABSOLUTE/PATH/TO/parakeet/.venv/bin/python",
+  "calendar_command": ["/ABSOLUTE/PATH/TO/a-calendar-cli", "...", "{date}"],
+  "opt_in_titles": [],
+  "opt_in_domains": [],
+  "analyst_command": ["{repo}/mac-automation/watcher/open-analyst.sh", "{workdir}", "{prompt_file}", "/ABSOLUTE/PATH/TO/claude"],
+  "analyst_workdir": "/ABSOLUTE/PATH/TO/the/folder/whose/data/the/analyst/may/read",
+  "workdir_by_domain": {},
+  "prep_minutes": 15,
+  "lead_minutes": 2,
+  "tail_minutes": 10,
+  "overrun_quiet_minutes": 3,
+  "overrun_max_minutes": 60,
+  "max_transcriber_restarts": 5,
+  "fallback_builtin_mic": true
+}

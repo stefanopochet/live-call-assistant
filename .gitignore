@@ -1,0 +1,6 @@
+config.json
+sessions/
+mac-automation/build/
+__pycache__/
+*.pyc
+.venv/
