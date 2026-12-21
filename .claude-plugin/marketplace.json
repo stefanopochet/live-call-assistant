@@ -1,0 +1,16 @@
+{
+  "name": "live-call-assistant",
+  "description": "Live Call Assistant for Claude Code on macOS.",
+  "owner": {
+    "name": "Stefano Pochet",
+    "url": "https://github.com/stefanopochet"
+  },
+  "plugins": [
+    {
+      "name": "live-call-assistant",
+      "source": "./",
+      "description": "A live analyst for your video calls on macOS: follows a local transcript and flags numbers that don't match your own data. The skill needs the transcriber and the call watcher: ask Claude to follow INSTALL-ALL.md once.",
+      "category": "productivity"
+    }
+  ]
+}

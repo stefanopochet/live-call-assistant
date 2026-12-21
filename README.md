@@ -1,5 +1,9 @@
 # Live Call Assistant
 
+![Live Call Assistant: on the left the live transcript of a call, on the right Claude Code correcting "$18 per order" to $32.19 from the user's own data](docs/live-call-assistant-demo.gif)
+
+*A synthetic call with an invented company and numbers. The transcript and the suggestions are the tool's real output, played at 2× speed; the two-panel layout is made for this demo. In real use the suggestions appear in the Claude Code session you keep open next to the call.*
+
 A live analyst for your video calls, running on your Mac. It listens to the call locally, transcribes it with Parakeet on the Mac GPU, and a Claude Code session follows the transcript and suggests, while you are still talking:
 
 - **🔢 Correction**: a number said in the call that does not match the data ("Sam says $50 per qualified lead → the data says $80").

@@ -1,0 +1,22 @@
+{
+  "name": "live-call-assistant",
+  "version": "0.1.0",
+  "description": "A live analyst for your video calls on macOS: follows a local transcript and flags numbers that don't match your own data. The skill needs the transcriber and the call watcher: ask Claude to follow INSTALL-ALL.md once.",
+  "author": {
+    "name": "Stefano Pochet",
+    "url": "https://github.com/stefanopochet"
+  },
+  "homepage": "https://github.com/stefanopochet/live-call-assistant",
+  "repository": "https://github.com/stefanopochet/live-call-assistant",
+  "license": "MIT",
+  "keywords": [
+    "meetings",
+    "transcription",
+    "parakeet",
+    "macos",
+    "video-calls"
+  ],
+  "skills": [
+    "./skill/"
+  ]
+}
